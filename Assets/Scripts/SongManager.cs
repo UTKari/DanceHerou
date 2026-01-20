@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.Events;
+
 public class SongManager : MonoBehaviour
 {
     [SerializeField]
@@ -8,6 +9,8 @@ public class SongManager : MonoBehaviour
     private UnityEvent onSetSong;
     [SerializeField]
     private UnityEvent onSongCancel;
+    [SerializeField]
+    private CharacterData characterData;
     private SongData currentSong;
     public void SetSong(SongData song)
     {
@@ -26,6 +29,6 @@ public class SongManager : MonoBehaviour
     {
         onSongCancel?.Invoke();
         SoundManager.instance.StopMusic();
-        character.Play("Idle", 0, 0f);
+        character.Play(characterData.idleAnimationName, 0, 0f);
     }
 }
