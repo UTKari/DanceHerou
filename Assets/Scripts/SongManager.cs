@@ -1,0 +1,31 @@
+using UnityEngine;
+using UnityEngine.Events;
+public class SongManager : MonoBehaviour
+{
+    [SerializeField]
+    private Animator character;
+    [SerializeField]
+    private UnityEvent onSetSong;
+    [SerializeField]
+    private UnityEvent onSongCancel;
+    private SongData currentSong;
+    public void SetSong(SongData song)
+    {
+        onSetSong?.Invoke();
+        currentSong = song;
+        PlaySong();
+    }
+    
+    public void PlaySong()
+    {
+        SoundManager.instance.PlayMusic(currentSong.songName);
+        character.Play(currentSong.animationName, 0, 0f);
+    }
+    
+    public void StopSong()
+    {
+        onSongCancel?.Invoke();
+        SoundManager.instance.StopMusic();
+        character.Play("Idle", 0, 0f);
+    }
+}
