@@ -16,7 +16,6 @@ public class SongManager : MonoBehaviour
     {
         onSetSong?.Invoke();
         currentSong = song;
-        PlaySong();
     }
     
     public void PlaySong()
@@ -25,6 +24,10 @@ public class SongManager : MonoBehaviour
         character.Play(currentSong.animationName, 0, 0f);
     }
     
+    public void GetReady()
+    {
+        character.Play(characterData.readyAnimationName, 0, 0f);
+    }
     public void StopSong()
     {
         onSongCancel?.Invoke();
