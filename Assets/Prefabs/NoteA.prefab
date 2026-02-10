@@ -163,4 +163,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d67df1d90683ddb49a6e773a862297f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Note
-  speed: 60
+  speed: 55
