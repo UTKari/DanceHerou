@@ -3,14 +3,15 @@ guid: a76c373dd87f84f4dbbe9d2d947bbf3d
 TrueTypeFontImporter:
   externalObjects: {}
   serializedVersion: 4
-  fontSize: 16
+  fontSize: 500
   forceTextureCase: -2
   characterSpacing: 0
   characterPadding: 1
   includeFontData: 1
   fontNames:
   - Winter Tosca
-  fallbackFontReferences: []
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 35ea0e3c455399442b0c0453180ce3e7, type: 3}
   customCharacters: 
   fontRenderingMode: 0
   ascentCalculationMode: 1
