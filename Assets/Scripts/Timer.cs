@@ -41,7 +41,7 @@ public class Timer : MonoBehaviour
         }
         else
         {
-            StartCoroutine(RunTimer());
+            timerCoroutine = StartCoroutine(RunTimer());
         }
     }
 

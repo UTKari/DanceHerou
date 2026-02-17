@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SongData
   songName: D
   animationName: ArmsHPHPD
-  notesConfig: {fileID: 4900000, guid: 4d2768b694f9bf54bb2f7e183d9b8774, type: 3}
-  speed: 450
+  notesConfig: {fileID: 4900000, guid: 62eb7eb1e413dfa40b9daa1d49c37a5e, type: 3}
+  speed: 550

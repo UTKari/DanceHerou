@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SongData
   songName: C
   animationName: Salsa Dancing
-  notesConfig: {fileID: 4900000, guid: 4d2768b694f9bf54bb2f7e183d9b8774, type: 3}
-  speed: 400
+  notesConfig: {fileID: 4900000, guid: 779d5d6df7148d743a28ce0e4c836bd1, type: 3}
+  speed: 450
